@@ -162,7 +162,7 @@ h2 em.neg{color:var(--neg)}
 </head>
 <body>
 <nav><div class="wrap"><a class="brand" href="#top"><b>76110</b> · Underwriting Case Study</a>
-<ul><li><a href="#findings">Findings</a></li><li><a href="#bridge">Cash flow</a></li><li><a href="#screen">Screen</a></li><li><a href="#model">Model</a></li><li><a href="#sensitivity">Sensitivity</a></li><li><a href="#downloads">Downloads</a></li></ul></div></nav>
+<ul><li><a href="#findings">Findings</a></li><li><a href="#bridge">Cash flow</a></li><li><a href="#screen">Screen</a></li><li><a href="#model">Model</a></li><li><a href="#sensitivity">Sensitivity</a></li><li><a href="#expensive">76109</a></li><li><a href="#downloads">Downloads</a></li></ul></div></nav>
 
 <header class="hero" id="top"><div class="wrap">
 <span class="pill"><i></i>Dallas–Fort Worth · Single-family rental · Zillow ZHVI &amp; ZORI, November 2026</span>
@@ -267,8 +267,21 @@ h2 em.neg{color:var(--neg)}
 </div>
 </section>
 
+<section id="expensive">
+<div class="kicker"><b>06</b><i></i>Expensive ZIP check</div><h2>What about a nicer area? <em class="neg">It’s an even worse rental.</em></h2><p class="sub">I tested 76109, an expensive Fort Worth ZIP next to TCU, using real Zillow listings for 3-bedroom houses (38 for sale, 40 for rent, December 22, 2026). Same assumptions as 76110.</p>
+<div class="tbl-wrap"><table class="tbl">
+<tr><th></th><th class="n">76110 (main case)</th><th class="n">76109 typical 3-bed</th><th class="n">76109 entry-level 3-bed</th></tr>
+<tr><td>House price</td><td class="n">$207,677</td><td class="n">$575,995 <span style="color:var(--muted)">median asking</span></td><td class="n">$318,000</td></tr>
+<tr><td>Monthly rent</td><td class="n">$1,723</td><td class="n">$3,173 <span style="color:var(--muted)">median listed</span></td><td class="n">$2,300</td></tr>
+<tr><td>Cash you put in</td><td class="n">$58,150</td><td class="n">$161,279</td><td class="n">$89,040</td></tr>
+<tr><td>Out of your pocket each month, Year 1</td><td class="n">–$255</td><td class="n" style="color:var(--neg);font-weight:700">–$1,654</td><td class="n">–$563</td></tr>
+<tr><td>How much your cash grows per year</td><td class="n" style="font-weight:700">3.3%</td><td class="n" style="color:var(--neg);font-weight:700">–5.4% (a loss)</td><td class="n" style="font-weight:700">0.7%</td></tr>
+</table></div>
+<p class="note">The lesson: in expensive areas, prices rise much faster than rents. The typical 76109 house costs about 2.8× more than in 76110 but rents for only about 1.8× more. These are asking prices and listed rents, not closed sales; the Year-10 sale is priced half a point above each house’s current cap rate, the same cushion as 76110.</p>
+</section>
+
 <section id="verdict">
-<div class="kicker"><b>06</b><i></i>Verdict</div><h2><em class="neg">Pass at 7%.</em> A disciplined, evidence-backed no.</h2>
+<div class="kicker"><b>07</b><i></i>Verdict</div><h2><em class="neg">Pass at 7%.</em> A disciplined, evidence-backed no.</h2>
 <p class="sub">76110 was my pick after skipping three risky-looking ZIP codes, and it still doesn’t make the cut. At today’s price and loan rate your money grows about 3% a year, less than a safe government bond, while you take on a big loan, tenant and empty-month risk, a house you can’t sell quickly, and 10 years of paying in each month.</p>
 <div class="grid3">
 <div class="tile"><h3 style="margin-top:0">End-to-end build</h3><p>Raw public data → automated ETL → quantitative screen → underwriting model → stress testing → a written recommendation.</p></div>
@@ -278,11 +291,11 @@ h2 em.neg{color:var(--neg)}
 </section>
 
 <section id="downloads">
-<div class="kicker"><b>07</b><i></i>Downloads</div>
+<div class="kicker"><b>08</b><i></i>Downloads</div>
 <h2>Everything <em>in one place</em></h2>
 <div class="dl three">
 <a class="dlc" href="https://github.com/ajaaypatil0108/dfw-rental-underwriting/raw/main/DFW_Rental_Underwriting_Model.xlsx"><span class="ext">XLSX</span><b>Excel model</b><span>ZIP screen with a ZIP dropdown, assumptions, sensitivity tables, amortization, pro forma and refreshable Zillow data.</span><em>Download →</em></a>
-<a class="dlc" href="https://github.com/ajaaypatil0108/dfw-rental-underwriting/raw/main/DFW_Rental_Underwriting_Model.pdf"><span class="ext">PDF</span><b>Case study deck</b><span>11-page visual walkthrough of the screen, the model and the verdict (June 2026 data).</span><em>Download →</em></a>
+<a class="dlc" href="https://github.com/ajaaypatil0108/dfw-rental-underwriting/raw/main/DFW_Rental_Underwriting_Model.pdf"><span class="ext">PDF</span><b>Case study deck</b><span>12-page visual walkthrough of the screen, the model, the 76109 check and the verdict (November 2026 data).</span><em>Download →</em></a>
 <a class="dlc" href="https://github.com/ajaaypatil0108/dfw-rental-underwriting"><span class="ext">GITHUB</span><b>Repository</b><span>All files and the README.</span><em>Open →</em></a>
 </div>
 <div class="chips"><span>Real-Estate Underwriting</span><span>10-Year Pro Forma</span><span>IRR · DSCR · Cap Rate</span><span>Sensitivity Analysis</span><span>Power Query (M)</span><span>Excel Data Tables</span><span>Dynamic ZIP Selector</span><span>Market Screening</span></div>
